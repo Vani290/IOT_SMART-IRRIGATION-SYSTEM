@@ -1,0 +1,53 @@
+<!-- File: graph.html -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sensor Graph</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+<div class="container">
+<a class="navbar-brand" href="index.html">Smart Irrigation</a>
+</div>
+</nav>
+
+
+<main class="py-5">
+<div class="container">
+<h2 id="title">Sensor Graph</h2>
+<div id="graphArea" class="mt-3"></div>
+<p class="mt-3 small text-muted">If the graph does not show, make sure you put your ThingSpeak channel ID in the config of this file.</p>
+</div>
+</main>
+
+
+<footer class="bg-light py-3 text-center">Smart Irrigation Project</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// read ?field= from URL
+function getQueryParam(name){
+const url = new URL(window.location.href);
+return url.searchParams.get(name);
+}
+
+
+const FIELD = getQueryParam('field') || '1';
+const FIELD_NAME = { '1':'Temperature','2':'Humidity','3':'Soil Moisture','4':'Light' }[FIELD] || 'Sensor';
+document.getElementById('title').innerText = FIELD_NAME + ' - Live Graph';
+
+
+// Replace 3186649 below
+const CHANNEL_ID = '3186649';
+const chartUrl = https://thingspeak.com/channels/${CHANNEL_ID}/charts/${FIELD}?dynamic=true;
+
+
+document.getElementById('graphArea').innerHTML = <iframe width="100%" height="400" src="${chartUrl}"></iframe>;
+</script>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="chatbot-widget.js"></script>
+</body>
+</html>

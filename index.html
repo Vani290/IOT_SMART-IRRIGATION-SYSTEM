@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: url("https://images.unsplash.com/photo-1511735643442-503bb3bd348a?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y3JvcHN8ZW58MHx8MHx8fDA%3D") 
+                        no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 50, 0, 0.25);
+            z-index: -1;
+        }
+
+        h1, h2, h3 { color:#2d7a46; font-weight:700; }
+        .card { border-radius:15px; box-shadow:0 4px 10px rgba(0,0,0,0.2); backdrop-filter: blur(3px); background: rgba(255,255,255,0.85); }
+        .btn-custom { background:#2d7a46; color:white; border-radius:10px; padding:10px 18px; }
+        .btn-custom:hover { background:#25663b; color:white; }
+
+        .hero {
+            background: rgba(30, 80, 40, 0.65);
+            color: white;
+            padding: 60px 0;
+            border-radius: 10px;
+        }
+
+        .card-btn { min-width: 180px; }
+        .small-note { font-size: 0.9rem; color: #555; }
+    </style>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Krishi Sahayak</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  </head>
+
+  <body>
+
+<!-- ⭐ CLEAN TOP NAVBAR (ONLY THIS REMAINS) -->
+<nav class="navbar navbar-dark px-3" style="background:#2d7a46;">
+    <span class="navbar-brand mb-0 h4"><i class="fa-solid fa-seedling"></i> Krishi Sahayak</span>
+
+    <div>
+        <a href="#contact" class="text-white" style="text-decoration:none; font-size:16px;">
+            Contact Us
+        </a>
+    </div>
+</nav>
+
+<div class="container mt-4">
+
+<!-- HERO SECTION -->
+<header class="hero text-center">
+  <div class="container">
+    <h1 class="display-5">Smart Irrigation & Crop Monitoring System</h1>
+    <p class="lead">Auto-irrigation based on soil moisture + real-time monitoring of temperature, humidity, moisture & light.</p>
+
+    <div class="d-flex justify-content-center gap-3 mt-4">
+      <a href="dashboard.html" class="btn btn-light btn-lg">Live Dashboard</a>
+      <a href="sensors.html" class="btn btn-outline-light btn-lg">Sensor Graphs</a>
+      <a href="motor.html" class="btn btn-outline-light btn-lg">Motor Control</a>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN CONTENT -->
+<main class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Problem Statement</h5>
+            <p class="card-text">Manual irrigation causes water waste and inconsistent crop health. Our system automates watering based on soil moisture and provides live monitoring to farmers.</p>
+            <p class="small-note">Click Live Dashboard to view sensor values and graphs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">How it helps</h5>
+            <ul>
+              <li>Save water by automating irrigation</li>
+              <li>Monitor crop environment remotely</li>
+              <li>Simple control for motor ON/OFF</li>
+            </ul>
+            <p class="small-note">Works with ThingSpeak for cloud graphs — no login required for farmers.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="my-5">
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <h4>IGDTUW CSE 3</h4>
+      <p style="font-size: 20px; color: white;">TRIPTI          22101012024</p>
+      <p style="font-size: 20px; color: white;">VANI            22501012024</p>
+      <p style="font-size: 20px; color: white;">VANISHA         22701012024</p>
+      <p style="font-size: 20px; color: white;">YASHIKA KOTIA   23401012024</p>
+ 
+    </section>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-light py-3 text-center">
+  <div class="container">Made for farmers — Smart Irrigation Project</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="chatbot-widget.js"></script>
+</body>
+</html>
